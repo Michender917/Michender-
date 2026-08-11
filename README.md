@@ -1,2 +1,2 @@
 # Michender-
-Yon jèn kigen anpil talan ki vle ede lòt oarey mwen
+Yon jèn kigen anpil talan ki vle ede lòt parey mwen
